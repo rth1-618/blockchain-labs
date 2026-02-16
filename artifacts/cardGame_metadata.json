@@ -1,0 +1,131 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "compareCards",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "p1Card",
+				"outputs": [
+					{
+						"internalType": "enum cardGame.Suit",
+						"name": "suit",
+						"type": "uint8"
+					},
+					{
+						"internalType": "enum cardGame.Value",
+						"name": "value",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "p2Card",
+				"outputs": [
+					{
+						"internalType": "enum cardGame.Suit",
+						"name": "suit",
+						"type": "uint8"
+					},
+					{
+						"internalType": "enum cardGame.Value",
+						"name": "value",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "enum cardGame.Suit",
+						"name": "s",
+						"type": "uint8"
+					},
+					{
+						"internalType": "enum cardGame.Value",
+						"name": "v",
+						"type": "uint8"
+					}
+				],
+				"name": "selectP1Card",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "enum cardGame.Suit",
+						"name": "s",
+						"type": "uint8"
+					},
+					{
+						"internalType": "enum cardGame.Value",
+						"name": "v",
+						"type": "uint8"
+					}
+				],
+				"name": "selectP2Card",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"cardGame.sol": "cardGame"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"cardGame.sol": {
+			"keccak256": "0xb32f4fc31a58230c46662e10860e3ca6a84d29886d67056898dd931a9d539522",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://34bbbe42c8c7989ddd8f5ed9fd698d39d06d3a3f063cd1078cc7d1a603524281",
+				"dweb:/ipfs/QmZUJKY6kQuPsau1CKuHyNnNs5GnUrobgNaPKb4ZCrytrk"
+			]
+		}
+	},
+	"version": 1
+}

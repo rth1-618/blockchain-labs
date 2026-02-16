@@ -1,0 +1,98 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "secondsRemaining",
+						"type": "uint256"
+					}
+				],
+				"name": "display",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "date",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "remaining",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "bday",
+						"type": "uint256"
+					}
+				],
+				"name": "secondsToNextBirthday",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"ex11.sol": "ex11"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"ex11.sol": {
+			"keccak256": "0x31c5d3d39a436d53b6cdff057ce699be965a0c97a06d560a8d57f91ca0c99d5e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://0bb9220d23c12d2f94b99553f5f75bc6de904fb7f8fa79f157d797ddb5142f76",
+				"dweb:/ipfs/QmSXCtLdVwdMExGAaSsUaNQbZoo4kbTbUW7cjf353zdKes"
+			]
+		}
+	},
+	"version": 1
+}

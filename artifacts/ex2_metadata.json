@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256[2]",
+						"name": "x",
+						"type": "uint256[2]"
+					}
+				],
+				"name": "Display",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "modXY",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"ex3.sol": "ex2"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"ex3.sol": {
+			"keccak256": "0xbdb365eea3e565914a244d41c3bda963f3442796d94609400976dd32e4bfe5f4",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://3eea2eeebe8c9528c8510af0560483c6a149087c3ea61328fba75f40938a45ef",
+				"dweb:/ipfs/QmPVL2bdNrwmcap2CB3LrWLKmLPV1aTgLW83ELpvpKz3hK"
+			]
+		}
+	},
+	"version": 1
+}
