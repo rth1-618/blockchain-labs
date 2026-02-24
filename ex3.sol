@@ -22,7 +22,7 @@ contract CallerWrong {
 contract CallerFixed {
     // Fix: match storage layout with Called:
     // slot 0 must be counter, so put counter FIRST
-    uint256 public counter; // slot 0 (matches Called.counter)
+    uint256 public ctr; // slot 0 (matches Called.counter)
     address public calledAddress; // slot 1
     constructor(address _calledAddress) {
         calledAddress = _calledAddress;

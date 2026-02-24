@@ -3,6 +3,7 @@ pragma solidity ^0.8.20;
 contract Called {
     string public message;
     event Received(address sender, uint256 value, string note);
+    event Notif(string s);
     fallback() external payable {
         emit Received(msg.sender, msg.value, "FB called");
     }
@@ -14,7 +15,9 @@ contract Called {
         emit Received(msg.sender, msg.value, _data);
     }
     function withdraw() public {
-        payable(msg.sender).transfer(address(this).balance);
+        (bool success, ) = address(this).call{value: address(this).balance}("");
+        require(success, "Transfer failed");
+        emit Notif("Withdraw successful");
     }
 }
 contract CallerFixed {
@@ -36,8 +39,8 @@ contract CallerFixed {
     }
     // Send ETH with unknown selector -> triggers fallback()
     function callFB(address payable _addr) public payable {
-        (bool success, bytes memory data) = _addr.call{value: msg.value}(
-            abi.encodeWithSignature("doesNotExist(address)", _addr)
+        (bool success, bytes memory data) = _addr.call(
+            abi.encodeWithSignature("withdraw()")
         );
         emit Response(success, data);
         require(success, "callFB failed");

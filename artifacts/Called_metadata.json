@@ -6,24 +6,83 @@
 	"output": {
 		"abi": [
 			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "s",
+						"type": "string"
+					}
+				],
+				"name": "Notif",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "address",
+						"name": "sender",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "value",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "note",
+						"type": "string"
+					}
+				],
+				"name": "Received",
+				"type": "event"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "fallback"
+			},
+			{
 				"inputs": [],
-				"name": "counter",
+				"name": "message",
 				"outputs": [
 					{
-						"internalType": "uint256",
+						"internalType": "string",
 						"name": "",
-						"type": "uint256"
+						"type": "string"
 					}
 				],
 				"stateMutability": "view",
 				"type": "function"
 			},
 			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_data",
+						"type": "string"
+					}
+				],
+				"name": "setMessage",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
 				"inputs": [],
-				"name": "increment",
+				"name": "withdraw",
 				"outputs": [],
 				"stateMutability": "nonpayable",
 				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
 			}
 		],
 		"devdoc": {
@@ -39,7 +98,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"ex3.sol": "Called"
+			"ex4.sol": "Called"
 		},
 		"evmVersion": "osaka",
 		"libraries": {},
@@ -53,12 +112,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"ex3.sol": {
-			"keccak256": "0x93d03a976831a06b78de09ed36a7c237154c4c7841a178134f06f5a64a793dd2",
+		"ex4.sol": {
+			"keccak256": "0xeae3337c3064a1bbc3beb0003b4bf3e92fbc41022263acc999c7f73d48bcc2a7",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://af9961455f8a2402d9044a1f93091ffa5df5495e09bd68196e63eeb3108a6010",
-				"dweb:/ipfs/QmWbJWDUhsVhSwTY3rDMqLQh4BbDg8vziMcmFWHC1uUHdG"
+				"bzz-raw://25af9a06587c395912728833510efb37597405942f9882ff6c0feea23b697ed4",
+				"dweb:/ipfs/Qma8TdvARh8gjsMMCSmyTBGWJDZeVCvpgShzZUVb3n2TAv"
 			]
 		}
 	},

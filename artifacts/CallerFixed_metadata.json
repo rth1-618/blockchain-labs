@@ -6,47 +6,79 @@
 	"output": {
 		"abi": [
 			{
+				"anonymous": false,
 				"inputs": [
 					{
-						"internalType": "address",
-						"name": "_calledAddress",
+						"indexed": false,
+						"internalType": "bool",
+						"name": "success",
+						"type": "bool"
+					},
+					{
+						"indexed": false,
+						"internalType": "bytes",
+						"name": "data",
+						"type": "bytes"
+					}
+				],
+				"name": "Response",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_addr",
 						"type": "address"
 					}
 				],
-				"stateMutability": "nonpayable",
-				"type": "constructor"
-			},
-			{
-				"inputs": [],
-				"name": "calledAddress",
-				"outputs": [
-					{
-						"internalType": "address",
-						"name": "",
-						"type": "address"
-					}
-				],
-				"stateMutability": "view",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "counter",
-				"outputs": [
-					{
-						"internalType": "uint256",
-						"name": "",
-						"type": "uint256"
-					}
-				],
-				"stateMutability": "view",
-				"type": "function"
-			},
-			{
-				"inputs": [],
-				"name": "delegateIncrement",
+				"name": "callFB",
 				"outputs": [],
-				"stateMutability": "nonpayable",
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_addr",
+						"type": "address"
+					}
+				],
+				"name": "callRC",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_addr",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "_msg",
+						"type": "string"
+					}
+				],
+				"name": "callSM",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "message",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
 				"type": "function"
 			}
 		],
@@ -63,7 +95,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"ex3.sol": "CallerFixed"
+			"ex4.sol": "CallerFixed"
 		},
 		"evmVersion": "osaka",
 		"libraries": {},
@@ -77,12 +109,12 @@
 		"remappings": []
 	},
 	"sources": {
-		"ex3.sol": {
-			"keccak256": "0x93d03a976831a06b78de09ed36a7c237154c4c7841a178134f06f5a64a793dd2",
+		"ex4.sol": {
+			"keccak256": "0xeae3337c3064a1bbc3beb0003b4bf3e92fbc41022263acc999c7f73d48bcc2a7",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://af9961455f8a2402d9044a1f93091ffa5df5495e09bd68196e63eeb3108a6010",
-				"dweb:/ipfs/QmWbJWDUhsVhSwTY3rDMqLQh4BbDg8vziMcmFWHC1uUHdG"
+				"bzz-raw://25af9a06587c395912728833510efb37597405942f9882ff6c0feea23b697ed4",
+				"dweb:/ipfs/Qma8TdvARh8gjsMMCSmyTBGWJDZeVCvpgShzZUVb3n2TAv"
 			]
 		}
 	},
